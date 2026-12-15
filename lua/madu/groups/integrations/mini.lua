@@ -51,10 +51,10 @@ return function(c, o)
     MiniFilesTitleFocused = { fg = c.fg, bg = float_bg, bold = true },
 
     -- mini.tabline (accent underline on the current buffer, modified buffers use the git "change" color)
-    MiniTablineCurrent = { fg = c.fg, bg = bg, bold = true, underline = true },
+    MiniTablineCurrent = { fg = c.fg, bg = bg, bold = true },
     MiniTablineVisible = { fg = c.fg, bg = bg },
     MiniTablineHidden = { fg = c.muted, bg = bg },
-    MiniTablineModifiedCurrent = { fg = c.git.change, bg = bg, bold = true, underline = true },
+    MiniTablineModifiedCurrent = { fg = c.git.change, bg = bg, bold = true },
     MiniTablineModifiedVisible = { fg = c.git.change, bg = bg },
     MiniTablineModifiedHidden = { fg = util.blend(c.git.change, c.bg, 0.7), bg = bg },
     MiniTablineFill = { bg = bg },
