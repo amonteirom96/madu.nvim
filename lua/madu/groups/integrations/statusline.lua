@@ -4,7 +4,7 @@
 ---@param c madu.Colors
 ---@param o madu.Config
 return function(c, o)
-  local bg = c.surface2
+  local bg = o.transparent and c.none or c.bg
   local hl = {
     StProject = { fg = c.blue, bg = bg },
     StGit = { fg = c.green, bg = bg },
